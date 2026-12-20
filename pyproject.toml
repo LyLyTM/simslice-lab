@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "simslice-lab"
+version = "0.1.0"
+description = "Exact simulation of slices and sections of simplices (arXiv:2612.27755)"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools]
+packages = ["simslice_lab"]
